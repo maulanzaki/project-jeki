@@ -82,7 +82,7 @@ public class tes {
     public void menampilkanRingkasanPeminjaman() {
         System.out.println("Ringkasan Peminjaman ");
         if (jumlahData == 0) {
-            System.out.println("Maaf, Data Belum Di-inputkan");
+            System.out.println("Maaf, Data Belum Di");
             return;
         }
         double totalPendapatan = 0;
